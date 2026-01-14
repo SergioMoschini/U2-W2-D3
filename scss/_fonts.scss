@@ -1,0 +1,13 @@
+$font-main: "Arial", sans-serif;
+
+$font-sizes: (
+  sm: 0.9rem,
+  md: 1rem,
+  lg: 1.2rem,
+  xl: 2.5rem,
+);
+
+@mixin title-big {
+  font-size: map-get($font-sizes, xl);
+  font-weight: 700;
+}

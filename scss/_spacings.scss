@@ -1,0 +1,23 @@
+$spaces: (
+  sm: 0.5rem,
+  normal: 1rem,
+  md: 1.5rem,
+  lg: 2rem,
+  xl: 3rem,
+  xxl: 4rem,
+);
+
+@each $key, $value in $spaces {
+  .p-block-#{$key} {
+    padding-block: $value;
+  }
+  .p-inline-#{$key} {
+    padding-inline: $value;
+  }
+  .m-block-#{$key} {
+    margin-block: $value;
+  }
+  .m-inline-#{$key} {
+    margin-inline: $value;
+  }
+}

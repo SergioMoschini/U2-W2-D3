@@ -1,0 +1,207 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+ul {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.p-block-sm {
+  padding-block: 0.5rem;
+}
+
+.p-inline-sm {
+  padding-inline: 0.5rem;
+}
+
+.m-block-sm {
+  margin-block: 0.5rem;
+}
+
+.m-inline-sm {
+  margin-inline: 0.5rem;
+}
+
+.p-block-normal {
+  padding-block: 1rem;
+}
+
+.p-inline-normal {
+  padding-inline: 1rem;
+}
+
+.m-block-normal {
+  margin-block: 1rem;
+}
+
+.m-inline-normal {
+  margin-inline: 1rem;
+}
+
+.p-block-md {
+  padding-block: 1.5rem;
+}
+
+.p-inline-md {
+  padding-inline: 1.5rem;
+}
+
+.m-block-md {
+  margin-block: 1.5rem;
+}
+
+.m-inline-md {
+  margin-inline: 1.5rem;
+}
+
+.p-block-lg {
+  padding-block: 2rem;
+}
+
+.p-inline-lg {
+  padding-inline: 2rem;
+}
+
+.m-block-lg {
+  margin-block: 2rem;
+}
+
+.m-inline-lg {
+  margin-inline: 2rem;
+}
+
+.p-block-xl {
+  padding-block: 3rem;
+}
+
+.p-inline-xl {
+  padding-inline: 3rem;
+}
+
+.m-block-xl {
+  margin-block: 3rem;
+}
+
+.m-inline-xl {
+  margin-inline: 3rem;
+}
+
+.p-block-xxl {
+  padding-block: 4rem;
+}
+
+.p-inline-xxl {
+  padding-inline: 4rem;
+}
+
+.m-block-xxl {
+  margin-block: 4rem;
+}
+
+.m-inline-xxl {
+  margin-inline: 4rem;
+}
+
+.btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  color: white;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+.btn:hover {
+  transform: scale(1.05);
+}
+
+.btn-primary {
+  background-color: #0e6cff;
+}
+
+.btn-secondary {
+  background-color: #ff8700;
+}
+
+.btn-tertiary {
+  background-color: #4caf50;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.animate {
+  animation: fadeDown 1s ease forwards;
+}
+
+body {
+  font-family: "Arial", sans-serif;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  background-color: #640fc5;
+  color: #f4f4f4;
+  padding-bottom: 3rem;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.hero-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 3rem;
+}
+
+.title-big {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 3rem auto;
+}
+
+.grid img {
+  width: 100%;
+  display: block;
+}/*# sourceMappingURL=style.css.map */

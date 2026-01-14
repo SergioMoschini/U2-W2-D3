@@ -1,0 +1,59 @@
+@import "reset";
+@import "colors";
+@import "fonts";
+@import "spacings";
+@import "mixins";
+@import "buttons";
+@import "animations";
+
+body {
+  font-family: $font-main;
+}
+
+.container {
+  @include container;
+}
+
+.hero {
+  background-color: $bg-hero;
+  color: $color-text;
+  padding-bottom: 3rem;
+}
+
+.navbar {
+  @include flex-between;
+  padding: 1.5rem 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.hero-content {
+  @include flex-between;
+  margin-top: 3rem;
+}
+
+.title-big {
+  @include title-big;
+  margin-bottom: 1rem;
+}
+
+.buttons {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+  margin: 3rem auto;
+}
+
+.grid img {
+  width: 100%;
+  display: block;
+}
